@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Colombia | Chapter 24 CSS Basics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    /* This later rule overrides the matching rule in styles.css. */
+    .cascade-demo {
+      color: #b3532c;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="../index.html">Discover Colombia</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../destinations.html">Places</a>
+      <a href="../culture.html">Culture</a>
+      <a href="chapter23.html" title="Open the Chapter 23 HTML examples">HTML Basics</a>
+      <a class="current-page" href="chapter24.html" title="Chapter 24 CSS examples">CSS Basics</a>
+      <a href="chapter25.html" title="Open the Chapter 25 positioning examples">Positioning</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner css-banner">
+      <div class="banner-content">
+        <p class="eyebrow">Chapter 24 · CSS styling</p>
+        <h1>How this website uses CSS</h1>
+        <p>These examples use the same Colombia colors, fonts, and cards as the rest of the site.</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <p class="eyebrow">Rules, selectors, properties, and values</p>
+      <h2>Three ways to add CSS</h2>
+      <p>A CSS rule has a selector and declarations. In <code>.external-demo { color: #24553f; }</code>, <code>.external-demo</code> is the selector, <code>color</code> is the property, and <code>#24553f</code> is its value.</p>
+
+      <div class="css-method-grid">
+        <article class="info-card">
+          <h3>External stylesheet</h3>
+          <p class="external-demo">This class is styled in the shared styles.css file.</p>
+          <p>The three main pages and both chapter examples link to the same external file.</p>
+        </article>
+        <article class="info-card">
+          <h3>Internal style element</h3>
+          <p class="cascade-demo">This text uses the later internal CSS rule.</p>
+          <p>The same <code>.cascade-demo</code> rule is in styles.css. The internal rule is later, so its color wins in the cascade.</p>
+        </article>
+        <article class="info-card">
+          <h3>Inline style attribute</h3>
+          <p class="inline-demo" style="color: #b3532c;">This paragraph uses an inline color.</p>
+          <p>The inline color overrides the external color on this paragraph only.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="content-section">
+        <p class="eyebrow">Selectors, text, and layout</p>
+        <h2>Match the style to the content</h2>
+        <div class="css-method-grid">
+          <article class="example-box">
+            <h3>Element selector</h3>
+            <p>The shared stylesheet uses <code>body</code>, <code>h1</code>, and <code>p</code> selectors to set default page typography and spacing.</p>
+          </article>
+          <article class="example-box">
+            <h3>Class selector and span</h3>
+            <p>The <span class="highlight">coffee region</span> uses a span with the <code>highlight</code> class to style just a few words.</p>
+          </article>
+          <article class="example-box alignment-demo">
+            <h3>Color, background, and alignment</h3>
+            <p>Shared rules set text colors, background colors, and centered text.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← Back to home</a></p>
+  </footer>
+</body>
+</html>

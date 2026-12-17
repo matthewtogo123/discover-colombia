@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Colombia | Chapter 23 HTML Basics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="../index.html">Discover Colombia</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html" title="Return to the home page">Home</a>
+      <a href="../destinations.html" title="Read about Colombia's destinations">Places</a>
+      <a href="../culture.html" title="Read about Colombian culture">Culture</a>
+      <a class="current-page" href="chapter23.html" title="Chapter 23 HTML examples">HTML Basics</a>
+      <a href="chapter24.html" title="Open the Chapter 24 CSS examples">CSS Basics</a>
+      <a href="chapter25.html" title="Open the Chapter 25 positioning examples">Positioning</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner basics-banner">
+      <div class="banner-content">
+        <p class="eyebrow">Chapter 23 · Fundamentals of HTML</p>
+        <h1>HTML building blocks</h1>
+        <p>Use this page to spot common HTML elements in the Colombia website.</p>
+        <a class="button-link" href="#lists-and-links" title="Jump down to the lists and links example">Jump to examples</a>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Headings, paragraphs, and text</h2>
+      <div class="example-box">
+        <h3>A quick Colombia fact</h3>
+        <p><strong>Capital:</strong> Bogotá<br><strong>Region:</strong> Andes mountains</p>
+        <p>Colombia has many landscapes. <em>Its regions each have their own character.</em> The highlighted word <span class="highlight">variety</span> is inside a span element.</p>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="content-section" id="lists-and-links">
+        <!-- This id is the destination for the "Jump to examples" link above. -->
+        <h2>Lists and links</h2>
+        <div class="example-grid">
+          <div class="example-box">
+            <h3>Unordered list</h3>
+            <ul>
+              <li>Mountains</li>
+              <li>Caribbean coast</li>
+              <li>Coffee region</li>
+            </ul>
+          </div>
+          <div class="example-box">
+            <h3>Ordered list</h3>
+            <ol>
+              <li>Choose a destination</li>
+              <li>Read about the region</li>
+              <li>Explore another page</li>
+            </ol>
+          </div>
+        </div>
+        <p><a class="text-link" href="../destinations.html" title="Open the Places page in this website">Visit the Places page →</a></p>
+      </div>
+    </section>
+
+    <section class="content-section destination-grid" id="photo-example">
+      <div>
+        <p class="eyebrow">Image example</p>
+        <h2>Describe images with alt text</h2>
+        <p>The <strong>alt</strong> attribute describes an image if it cannot be seen. The width and height attributes provide its dimensions.</p>
+        <p><a class="text-link" href="#lists-and-links" title="Return to the lists and links example">Back to lists ↑</a></p>
+      </div>
+      <figure class="image-credit-wrap">
+        <img class="rounded-image example-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Landscape_near_Gigante%2C_Colombia_01.jpg/1280px-Landscape_near_Gigante%2C_Colombia_01.jpg" alt="Mountain landscape near Gigante, Colombia" title="Landscape near Gigante, Colombia" width="1280" height="389">
+        <figcaption>Photo by Bernard Gagnon, <a href="https://creativecommons.org/licenses/by-sa/4.0/" title="Read the image license">CC BY-SA 4.0</a>.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="../index.html" title="Return to the Colombia home page">← Back to home</a></p>
+  </footer>
+</body>
+</html>

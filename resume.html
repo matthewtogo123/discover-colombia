@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matthew Torres's education, work experience, skills, languages, and volunteer experience.">
+  <title>Matthew Torres | Résumé</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .resume-banner {
+      min-height: 260px;
+    }
+
+    .resume-main {
+      width: min(1100px, 86%);
+      margin: 0 auto;
+      padding: 46px 0 70px;
+    }
+
+    .resume-intro {
+      margin-bottom: 28px;
+    }
+
+    .resume-intro h1 {
+      margin-bottom: 8px;
+    }
+
+    .resume-intro p:last-child {
+      margin-bottom: 0;
+      color: #53635b;
+      font-size: 1.05rem;
+    }
+
+    .resume-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.85fr);
+      align-items: start;
+      gap: 24px;
+    }
+
+    .resume-primary,
+    .resume-sidebar {
+      display: grid;
+      gap: 22px;
+      min-width: 0;
+    }
+
+    .resume-card {
+      padding: 26px;
+      border: 1px solid #e4dccf;
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 8px 24px rgba(32, 54, 43, 0.06);
+    }
+
+    .resume-card h2 {
+      margin-bottom: 18px;
+      font-size: 1.7rem;
+    }
+
+    .resume-card h3 {
+      margin-bottom: 5px;
+      font-family: "Lato", Arial, sans-serif;
+      font-size: 1.05rem;
+    }
+
+    .resume-school,
+    .resume-role {
+      padding-bottom: 18px;
+      border-bottom: 1px solid #e8e2d7;
+    }
+
+    .resume-school:last-child,
+    .resume-role:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .resume-role + .resume-role,
+    .resume-school + .resume-school {
+      margin-top: 18px;
+    }
+
+    .resume-detail,
+    .resume-dates {
+      margin-bottom: 7px;
+      color: #53635b;
+    }
+
+    .resume-dates {
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .resume-role ul,
+    .resume-volunteer ul,
+    .resume-skills {
+      margin: 8px 0 0;
+      padding-left: 21px;
+    }
+
+    .resume-role li,
+    .resume-volunteer li,
+    .resume-skills li {
+      margin: 6px 0;
+    }
+
+    .resume-association {
+      margin: 14px 0 0;
+      padding: 12px 14px;
+      border-left: 3px solid #d78347;
+      background: #f7f4ec;
+    }
+
+    .resume-languages {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px 14px;
+      margin: 0;
+    }
+
+    .resume-languages dt {
+      font-weight: 700;
+    }
+
+    .resume-languages dd {
+      margin: 0;
+      color: #53635b;
+      text-align: right;
+    }
+
+    .resume-footer {
+      padding: 24px 7%;
+      background: #173c32;
+      color: white;
+      text-align: center;
+    }
+
+    .resume-footer p {
+      margin: 0;
+    }
+
+    .resume-footer a {
+      color: #f3c58e;
+      font-weight: 700;
+      text-underline-offset: 3px;
+    }
+
+    @media (max-width: 760px) {
+      .resume-main {
+        width: 90%;
+        padding: 32px 0 52px;
+      }
+
+      .resume-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      .site-header,
+      .resume-banner,
+      .resume-footer {
+        display: none;
+      }
+
+      .resume-main {
+        width: 100%;
+        padding: 0;
+      }
+
+      .resume-layout {
+        grid-template-columns: 1.65fr 0.85fr;
+        gap: 14px;
+      }
+
+      .resume-card {
+        padding: 16px;
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Discover Colombia</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="current-page" href="resume.html" aria-current="page">Résumé</a>
+    </nav>
+  </header>
+
+  <section class="page-banner basics-banner resume-banner">
+    <div class="banner-content">
+      <p class="eyebrow">Education · Experience · Skills</p>
+      <h1>Matthew Torres</h1>
+      <p>Résumé</p>
+    </div>
+  </section>
+
+  <main class="resume-main">
+    <div class="resume-intro">
+      <p class="eyebrow">Career interests</p>
+      <p>Business, marketing, and sales.</p>
+    </div>
+
+    <div class="resume-layout">
+      <div class="resume-primary">
+        <section class="resume-card" aria-labelledby="education-heading">
+          <h2 id="education-heading">Education</h2>
+          <div class="resume-school">
+            <h3>Brigham Young University — Marriott School of Business</h3>
+            <p class="resume-detail">Bachelor of Science in Entrepreneurial Management</p>
+            <p class="resume-dates">Anticipated graduation: April 2028</p>
+            <p class="resume-association"><strong>Association:</strong> BYU Marketing Fashion Association member, 2025–Present</p>
+          </div>
+        </section>
+
+        <section class="resume-card" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Work Experience</h2>
+
+          <article class="resume-role">
+            <h3>Paisa Pool Covers — Owner &amp; Operator</h3>
+            <p class="resume-dates">May 2026–Present</p>
+            <ul>
+              <li>Founded and operate a pool cover cleaning and maintenance business.</li>
+              <li>Manage customer acquisition, marketing, scheduling, billing, and business operations.</li>
+            </ul>
+          </article>
+
+          <article class="resume-role">
+            <h3>Fluence Marketing — Business Development Representative</h3>
+            <p class="resume-dates">February 2026–Present</p>
+            <ul>
+              <li>Generate sales opportunities through outbound cold calling.</li>
+              <li>Earned a merit-based raise for sales performance.</li>
+              <li>Consult businesses on SEO, PPC, lead generation, social media advertising, and web development.</li>
+            </ul>
+          </article>
+
+          <article class="resume-role">
+            <h3>King Saul Home Care — Direct Support Professional</h3>
+            <p class="resume-dates">September 2025–February 2026</p>
+            <ul>
+              <li>Provided daily care, behavioral support, and life skills development.</li>
+              <li>Maintained care documentation and coordinated with care teams.</li>
+            </ul>
+          </article>
+
+          <article class="resume-role">
+            <h3>Ziply Fiber — Sales Representative</h3>
+            <p class="resume-dates">May 2025–September 2025</p>
+            <ul>
+              <li>Exceeded weekly sales targets by 20%.</li>
+              <li>Sold residential fiber internet through door-to-door outreach.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="resume-card resume-volunteer" aria-labelledby="volunteer-heading">
+          <h2 id="volunteer-heading">Volunteer Experience</h2>
+          <h3>Full-Time Missionary &amp; Trainer</h3>
+          <p class="resume-dates">The Church of Jesus Christ of Latter-day Saints · Colombia · 2022–2024</p>
+          <ul>
+            <li>Trained and mentored missionary teams in leadership, goal setting, and time management.</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="resume-sidebar">
+        <section class="resume-card" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Skills</h2>
+          <ul class="resume-skills">
+            <li>Sales and closing</li>
+            <li>Business development</li>
+            <li>Digital marketing</li>
+            <li>Customer acquisition</li>
+            <li>Account management</li>
+            <li>Small business operations</li>
+          </ul>
+        </section>
+
+        <section class="resume-card" aria-labelledby="languages-heading">
+          <h2 id="languages-heading">Languages</h2>
+          <dl class="resume-languages">
+            <dt>English</dt>
+            <dd>Native</dd>
+            <dt>Spanish</dt>
+            <dd>Fluent</dd>
+          </dl>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="resume-footer">
+    <p><a href="index.html">← Back to the Discover Colombia homepage</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colombian Culture and Traditions | Discover Colombia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="scratch.css">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+  <header class="scratch-header" id="top">
+    <a class="scratch-brand" href="index.html">Discover Colombia</a>
+    <nav class="scratch-nav" aria-label="Scratch page navigation">
+      <a href="index.html">Home</a>
+      <a href="resume.html">Résumé</a>
+      <a href="app.html">Travel planner</a>
+      <a href="destinations.html">Places</a>
+      <a href="culture.html">Culture</a>
+    </nav>
+  </header>
+
+  <main class="scratch-main">
+    <section class="scratch-hero">
+      <p class="scratch-eyebrow">Culture · Travel · Traditions</p>
+      <h1>Discover Colombia's many traditions</h1>
+      <p>Explore a few cultural experiences across Colombia's diverse regions.</p>
+      <a class="scratch-button" href="#traditions">Jump to the itinerary</a>
+    </section>
+
+    <div class="scratch-grid">
+      <section class="scratch-card" id="traditions">
+        <p class="scratch-eyebrow">A sample itinerary</p>
+        <h2>Experiences to explore</h2>
+        <ol>
+          <li>
+            Learn about Andean traditions
+            <ul>
+              <li>Discover how coffee is grown in mountain regions.</li>
+              <li>Explore local markets and regional foods.</li>
+            </ul>
+          </li>
+          <li>
+            Experience the Caribbean coast
+            <ul>
+              <li>Listen for cumbia and other regional music.</li>
+              <li>Learn about Cartagena's historic streets and plazas.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="scratch-card">
+        <p class="scratch-eyebrow">A Colombian landscape</p>
+        <h2>Cartagena by the coast</h2>
+        <figure class="scratch-figure">
+          <img
+            class="scratch-image"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Buildings_in_Cartagena%2C_Colombia_01.jpg/1280px-Buildings_in_Cartagena%2C_Colombia_01.jpg"
+            alt="Colorful buildings along the coast in Cartagena, Colombia"
+            width="1280"
+            height="633">
+          <figcaption>
+            Photo by Bernard Gagnon,
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="scratch-card">
+        <p class="scratch-eyebrow">Watch and learn</p>
+        <h2>Colombia culture video</h2>
+        <div class="video-embed">
+          <iframe
+            src="https://www.youtube.com/embed/lkxiMxYGZt0"
+            title="Colombia culture video"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+    </div>
+
+    <section class="scratch-card tableau-section">
+      <div class="tableau-heading">
+        <p class="scratch-eyebrow">Explore the data</p>
+        <h2>Colombia Tourism Intelligence</h2>
+        <p class="tableau-subtitle">International Visitors &amp; Travel Trends | 2015–2026.</p>
+        <p class="tableau-scroll-hint">On narrower screens, swipe or scroll horizontally within the dashboard when needed to view its full width.</p>
+      </div>
+      <div class="tableau-frame" role="region" aria-label="Scrollable Tableau dashboard" tabindex="0">
+        <tableau-viz
+          class="tableau-viz"
+          src="https://public.tableau.com/views/ColombiaTourismIntelligence/ColombiaTourismIntelligence"
+          width="100%"
+          height="2100"
+          toolbar="bottom"
+          hide-tabs
+          aria-label="Interactive Colombia Tourism Intelligence dashboard">
+        </tableau-viz>
+      </div>
+    </section>
+  </main>
+
+  <footer class="scratch-footer">
+    <a href="#top">Back to the top</a>
+  </footer>
+</body>
+</html>

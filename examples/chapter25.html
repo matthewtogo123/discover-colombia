@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Colombia | Chapter 25 Positioning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header" id="page-top">
+    <a class="site-name" href="../index.html">Discover Colombia</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../destinations.html">Places</a>
+      <a href="../culture.html">Culture</a>
+      <a href="chapter23.html">HTML Basics</a>
+      <a href="chapter24.html">CSS Basics</a>
+      <a class="current-page" href="chapter25.html">Positioning</a>
+    </nav>
+  </header>
+
+  <main class="positioning-main">
+    <section class="page-banner positioning-banner">
+      <div class="banner-content">
+        <p class="eyebrow">Chapter 25 · CSS positioning</p>
+        <h1>Positioning on the page</h1>
+        <p>Most content stays in normal flow. Positioning is used only for the examples below.</p>
+      </div>
+    </section>
+
+    <section class="content-section positioning-content">
+      <p class="eyebrow">Introduction to positioning</p>
+      <h2>Normal flow keeps content readable</h2>
+      <p>By default, sections and paragraphs appear one after another in the order they are written. The site header, navigation, and main content are separate parts of the page, and the header remains in the layout when it sticks to the top while scrolling.</p>
+      <div class="flow-example">
+        <h3>Width, margin, and padding</h3>
+        <p>This example stays in normal flow. Its width is limited, its margin centers it, and its padding creates space inside the border.</p>
+        <p>The rest of the lesson continues below it instead of overlapping it.</p>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="content-section positioning-content">
+        <p class="eyebrow">Positioning with z-index</p>
+        <h2>Overlap items on purpose</h2>
+        <p>The stage is a positioning reference. Its three labels use absolute positioning; larger z-index values place them in front of lower values.</p>
+        <div class="stack-stage" aria-label="Three overlapping boxes demonstrating z-index">
+          <div class="stack-layer layer-one">Back layer<br>z-index: 1</div>
+          <div class="stack-layer layer-two">Middle layer<br>z-index: 2</div>
+          <div class="stack-layer layer-three">Front layer<br>z-index: 3</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section positioning-content">
+      <p class="eyebrow">Float and text wrapping</p>
+      <h2>Let text flow beside an image</h2>
+      <div class="float-demo">
+        <img class="float-image" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Buildings_in_Cartagena%2C_Colombia_01.jpg/1280px-Buildings_in_Cartagena%2C_Colombia_01.jpg" alt="Coastal buildings in Cartagena, Colombia" width="1280" height="633">
+        <p>Cartagena is a historic city on Colombia's Caribbean coast. In this example, the image floats to the left, so the text wraps beside it and then continues below. The margin gives the words room around the image.</p>
+        <p>Float is used here as a small demonstration rather than as the main page layout.</p>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="content-section positioning-content">
+        <p class="eyebrow">Fixed positioning</p>
+        <h2>A control that stays with the browser window</h2>
+        <p>The Back to top link at the lower-right is fixed relative to the browser window. It appears only on this lesson page, and extra space below the content keeps it from covering the final text.</p>
+      </div>
+    </section>
+  </main>
+
+  <a class="fixed-top-link" href="#page-top" aria-label="Back to top" title="Back to the top of the page">Back to top ↑</a>
+
+  <footer class="site-footer">
+    <p><a href="../index.html">← Back to home</a></p>
+  </footer>
+</body>
+</html>
